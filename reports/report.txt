@@ -1,0 +1,77 @@
+# MEMORY MANAGEMENT UNIT (MMU) DESIGN USING VERILOG HDL
+
+Project Name:
+Memory Management Unit (MMU) Design using Verilog HDL
+
+Objective:
+To design and verify a simplified Memory Management Unit capable of translating virtual addresses into physical addresses while performing page validation and access permission checking.
+
+## Design Specifications:
+
+Virtual Address Width : 16 bits
+Physical Address Width: 16 bits
+Page Size             : 256 Bytes
+VPN Width             : 8 bits
+Offset Width          : 8 bits
+
+## Features:
+
+* Virtual to Physical Address Translation
+* Page Table Lookup
+* Valid Bit Checking
+* Read Permission Checking
+* Write Permission Checking
+* Page Fault Detection
+* Protection Fault Detection
+
+## Tools Used:
+
+* Verilog HDL
+* Visual Studio Code
+* Icarus Verilog
+* GTKWave
+
+## Test Cases:
+
+1. Valid Translation
+   Virtual Address : 0x1234
+   Physical Address: 0x5634
+   Result          : PASS
+
+2. Invalid Page
+   Virtual Address : 0x9999
+   Page Fault      : PASS
+
+3. Write Protected Page
+   Virtual Address : 0x20AA
+   Protection Fault: PASS
+
+4. Valid Read Access
+   Virtual Address : 0x20AA
+   Physical Address: 0x80AA
+   Result          : PASS
+
+## Simulation Results:
+
+* Address translation verified successfully.
+* Page faults generated correctly.
+* Protection faults generated correctly.
+* Waveforms verified using GTKWave.
+
+## Applications:
+
+* Modern processors
+* Operating systems
+* Virtual memory systems
+* Embedded systems
+* Secure computing
+
+## Conclusion:
+
+The MMU successfully performs address translation and memory protection operations. The project demonstrates important concepts of computer architecture, operating systems, and digital design.
+
+## Status:
+
+Simulation Completed Successfully.
+Waveforms Generated Successfully.
+Ready for GitHub Upload.

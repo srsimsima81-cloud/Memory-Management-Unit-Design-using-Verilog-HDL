@@ -1,0 +1,42 @@
+# Simulation files
+
+*.vcd
+*.fst
+
+# Compiled outputs
+
+*.out
+*.exe
+*.o
+
+# Icarus Verilog files
+
+*.vvp
+
+# GTKWave session files
+
+*.gtkw
+
+# Temporary files
+
+*.tmp
+*.log
+
+# VS Code
+
+.vscode/
+
+# Vivado files
+
+*.jou
+*.str
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
